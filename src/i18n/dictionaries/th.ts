@@ -1,0 +1,702 @@
+import type { HomeDictionary } from "../types";
+
+export const thDictionary: HomeDictionary = {
+  meta: {
+    title: "CHIANG MUAN — ยักษ์คอยาวแห่งเชียงม่วน",
+    description:
+      "แหล่งค้นพบและพิพิธภัณฑ์ฟอสซิลไดโนเสาร์คอยาวแห่งเชียงม่วน จังหวัดพะเยา",
+  },
+  nav: {
+    brandSub: "CHIANG MUAN",
+    brand: "เชียงม่วน",
+    items: [
+      { label: "หน้าแรก", href: "" },
+      { label: "เกี่ยวกับเรา", href: "/about" },
+      { label: "ข่าวสาร", href: "/news" },
+      { label: "ไดโนเสาร์", href: "/dinosaur" },
+      { label: "ติดต่อเรา", href: "/contact" },
+    ],
+    cta: "วางแผนเยี่ยมชม",
+  },
+  hero: {
+    kicker: "PY01  ·  SAUROPODA  ·  เชียงม่วน, พะเยา",
+    titleLine1: "ยักษ์คอยาว",
+    titleLine2: "แห่งเชียงม่วน",
+    descriptionLine1: "ซอโรพอดที่ขุดพบที่อำเภอเชียงม่วน จังหวัดพะเยา",
+    descriptionLine2: "สำรวจกระดูกจริงทีละชิ้น จากหน้าดินถึงห้องปฏิบัติการ",
+    primaryCta: "สำรวจโครงกระดูก",
+    secondaryCta: "ดูวิดีโอ 20 นาที",
+    specimenHeaderLeft: "SPECIMEN",
+    specimenHeaderRight: "PY01",
+    specimenCode: "PY01-[XX]",
+    specimenLabel: "กระดูกสันหลังส่วนหลัง",
+    specimenMeta: "BAN MANG · CHIANG MUAN · PHAYAO",
+    scaleNote: "1.7 ม. · สเกลชั่วคราว",
+    rulerTop: "0 M",
+    rulerBottom: "-[XXX] MA",
+    scrollCue: "SCROLL TO DIG ↓",
+  },
+  stats: {
+    ariaLabel: "สถิติสำคัญ",
+    items: [
+      { value: "104", label: "ชิ้นส่วนฟอสซิลที่ค้นพบ" },
+      { value: "[XX] ม.", label: "ความยาวลำตัวโดยประมาณ" },
+      { value: "[XX] ตัน", label: "น้ำหนักตัวโดยประมาณ" },
+      { value: "[XXX]", label: "ล้านปีก่อนในยุคจูแรสซิก" },
+    ],
+  },
+  marquee: ["ขุดค้น", "ศึกษา", "อนุรักษ์", "เผยแพร่"],
+  timeline: {
+    index: "01 / TIMELINE",
+    title: "เลื่อนลง = ย้อนเวลา",
+    subtitle:
+      "เดินทางย้อนกลับไปหลายร้อยล้านปี เพื่อดูช่วงเวลาที่ยักษ์คอยาวแห่งเชียงม่วนเคยมีชีวิตอยู่",
+    tabListLabel: "ยุคทางธรณีวิทยา",
+    eras: [
+      {
+        id: "triassic",
+        period: "252 – 201 ล้านปีก่อน",
+        name: "ไทรแอสซิก",
+        ageTag: "230 ล้านปี • ยุคไทรแอสซิกตอนปลาย",
+        badge: "จุดเริ่มต้น",
+        quote: "“รุ่งอรุณแห่งยุคไดโนเสาร์ ก่อนการกำเนิดของยักษ์คอยาว”",
+        description:
+          "สภาพภูมิประเทศในภาคเหนือของไทยเริ่มก่อตัวเป็นแอ่งตะกอนแม่น้ำโบราณ ซึ่งเป็นสภาพแวดล้อมสำคัญในการสะสมซากดึกดำบรรพ์",
+        placeholderCaption: "ภาพประกอบชั้นหินยุคไทรแอสซิก (Placeholder)",
+      },
+      {
+        id: "jurassic",
+        period: "201 – 145 ล้านปีก่อน",
+        name: "จูแรสซิก",
+        ageTag: "170 ล้านปี • ยุคจูแรสซิกตอนกลาง",
+        badge: "ไฮไลต์เชียงม่วน",
+        quote: "“ซากไดโนเสาร์คอยาวที่เก่าแก่ที่สุดในเอเชียตะวันออกเฉียงใต้”",
+        description:
+          "ค้นพบชิ้นส่วนกระดูกไดโนเสาร์ซอโรพอดขนาดใหญ่ในหมวดหินเชียงม่วน สะท้อนความอุดมสมบูรณ์ของระบบนิเวศดึกดำบรรพ์ในจังหวัดพะเยา",
+        placeholderCaption:
+          "ภาพจำลองสภาพแวดล้อมและแหล่งขุดค้นยุคจูแรสซิก (Placeholder)",
+      },
+      {
+        id: "cretaceous",
+        period: "145 – 66 ล้านปีก่อน",
+        name: "ครีเทเชียส",
+        ageTag: "130 ล้านปี • ยุคครีเทเชียสตอนต้น",
+        badge: "วิวัฒนาการต่อเนื่อง",
+        quote: "“ยุคทองแห่งความหลากหลายของไดโนเสาร์บนผืนแผ่นดินไทย”",
+        description:
+          "เชื่อมโยงหลักฐานทางธรณีวิทยาจากแอ่งเชียงม่วนสู่แหล่งฟอสซิลสำคัญอื่นๆ ในภูมิภาค เพื่อทำความเข้าใจวิวัฒนาการของสัตว์เลื้อยคลานยักษ์",
+        placeholderCaption: "ภาพเปรียบเทียบสายพันธุ์ยุคครีเทเชียส (Placeholder)",
+      },
+    ],
+  },
+  explore: {
+    index: "02 / EXPLORE",
+    title: "สำรวจเชียงม่วน",
+    jumpLink: "เลือกโซนที่อยากสำรวจ ↓",
+    anatomyTitle: "ส่องกระดูกทีละชิ้น",
+    anatomySubtitle: "สำรวจโครงสร้างกระดูกสันหลัง ซี่โครง และขาของยักษ์คอยาว",
+    specimenCount: "104 ชิ้น",
+    specimenSubtitle: "คลังชิ้นส่วนฟอสซิลที่ขึ้นทะเบียนแล้ว",
+    siteCaption: "ภาพแหล่งขุดค้นจริง",
+    siteTitle: "แหล่งขุดค้นเชียงม่วน",
+    siteTag: "PHAYAO",
+    visitKicker: "VISIT MUSEUM",
+    visitTitleLine1: "มาเจอ",
+    visitTitleLine2: "ตัวจริง",
+    visitLink: "ดูข้อมูลการเข้าชม",
+    storyKicker: "BEHIND THE DIG",
+    storyTitle: "เบื้องหลังการทำงานของทีมนักบรรพชีวินวิทยา",
+    storyDescription:
+      "ตั้งแต่การสำรวจชั้นหิน การขุดแต่งอย่างประณีต ไปจนถึงการจัดแสดงเพื่อการเรียนรู้",
+    storyLink: "อ่านบันทึกภาคสนาม →",
+  },
+  fieldNotes: {
+    index: "03 / FIELD NOTES",
+    title: "บันทึกภาคสนาม",
+    accentText: "Field Journal...",
+    items: [
+      {
+        id: "note-1",
+        date: "FIELD LOG 01",
+        title: "วันแรกที่พบชิ้นส่วนกระดูก — เหตุการณ์สำคัญ",
+        specimenCode: "FY81-[01]",
+        specimenLabel: "กระดูกสันหลังส่วนคอ (Cervical)",
+        location: "หลุมขุดค้นเชียงม่วน • โซน A",
+      },
+      {
+        id: "note-2",
+        date: "FIELD LOG 02",
+        title: "ขั้นตอนการอนุรักษ์และห่อหุ้มโครงกระดูก",
+        specimenCode: "FY81-[02]",
+        specimenLabel: "กระดูกต้นขา (Femur)",
+        location: "ห้องปฏิบัติการอนุรักษ์ • โซน B",
+      },
+      {
+        id: "note-3",
+        date: "FIELD LOG 03",
+        title: "การประกอบและจัดทำต้นแบบสำหรับจัดแสดง",
+        specimenCode: "FY81-[03]",
+        specimenLabel: "กระดูกซี่โครง (Dorsal Rib)",
+        location: "อาคารจัดแสดงหลัก • เชียงม่วน",
+      },
+    ],
+  },
+  news: {
+    index: "04 / NEWS & EVENTS",
+    title: "ข่าว & กิจกรรม",
+    viewAll: "ดูทั้งหมด →",
+    items: [
+      {
+        id: "news-1",
+        title: "เปิดให้เข้าชมนิทรรศการโครงกระดูกจำลองขนาดเท่าตัวจริง",
+        date: "14 พ.ย. 2569",
+        category: "นิทรรศการ",
+      },
+      {
+        id: "news-2",
+        title: "ค่ายเยาวชนนักธรณีวิทยา สำรวจฟอสซิลและชั้นหินโบราณ",
+        date: "02 พ.ย. 2569",
+        category: "กิจกรรม",
+        hasPreview: true,
+      },
+      {
+        id: "news-3",
+        title: "อัปเดตความคืบหน้าการศึกษาวิจัยซากดึกดำบรรพ์ชุดใหม่",
+        date: "18 ต.ค. 2569",
+        category: "งานวิจัย",
+      },
+    ],
+  },
+  visit: {
+    kicker: "PLAN YOUR VISIT",
+    titleLine1: "มาเจอตัวจริง",
+    titleLine2: "ที่เชียงม่วน",
+    museumName: "พิพิธภัณฑ์ไดโนเสาร์เชียงม่วน จังหวัดพะเยา",
+    hours: "เปิดให้เข้าชมทุกวันพุธ – อาทิตย์ • 09:00 – 16:30 น.",
+    note: "เข้าชมฟรี • รองรับการเข้าชมแบบหมู่คณะและทัศนศึกษา",
+    cta: "วางแผนการเดินทาง →",
+  },
+  footer: {
+    columns: [
+      {
+        heading: "สำรวจ",
+        links: [
+          { label: "ยักษ์คอยาวแห่งเชียงม่วน", href: "#hero" },
+          { label: "ไทม์ไลน์ย้อนเวลา", href: "#timeline" },
+          { label: "ส่องกระดูกทีละชิ้น", href: "#explore" },
+          { label: "บันทึกภาคสนาม", href: "#field-notes" },
+        ],
+      },
+      {
+        heading: "ข้อมูลการเยี่ยมชม",
+        links: [
+          { label: "เวลาเปิด – ปิดทำการ", href: "#visit" },
+          { label: "แผนที่และการเดินทาง", href: "#visit" },
+          { label: "จองเข้าชมแบบหมู่คณะ", href: "#visit" },
+          { label: "ข่าว & กิจกรรม", href: "#news" },
+        ],
+      },
+      {
+        heading: "ติดต่อ",
+        links: [
+          { label: "อ.เชียงม่วน จ.พะเยา", href: "#visit" },
+          { label: "โทร. 054-XXX-XXX", href: "#visit" },
+          { label: "info@chiangmuan.example", href: "#visit" },
+        ],
+      },
+    ],
+    copyright: "© 2026 CHIANG MUAN Dinosaur Museum & Fossil Site.",
+    location: "Phayao, Thailand",
+  },
+  about: {
+    meta: {
+      title: "เกี่ยวกับเรา — CHIANG MUAN",
+      description:
+        "ความเป็นมา เหตุการณ์สำคัญ พันธกิจ และผู้อยู่เบื้องหลังแหล่งเรียนรู้ฟอสซิลไดโนเสาร์เชียงม่วน จังหวัดพะเยา",
+    },
+    hero: {
+      kicker: "ABOUT US",
+      titleLine1: "เราเล่าเรื่อง",
+      titleLine2: "กระดูก 104 ชิ้น",
+      subtitle:
+        "แหล่งเรียนรู้ซากดึกดำบรรพ์ประจำจังหวัดพะเยา — เปลี่ยนงานวิจัยในห้องปฏิบัติการให้เป็นเรื่องที่ทุกคนเข้าถึงได้",
+      imageCaption: "ภาพแหล่งขุดค้น / ทีมงานภาคสนาม",
+    },
+    story: {
+      index: "01 / STORY",
+      title: "ความเป็นมา",
+      paragraphs: [
+        "ย่อหน้าที่ 1: ความเป็นมาของการค้นพบซากกระดูกในพื้นที่วนอุทยานแก่งหลวง บ้านมาง อ.เชียงม่วน จ.พะเยา — ใคร พบเมื่อไร พบอย่างไร",
+        "ย่อหน้าที่ 2: ความร่วมมือระหว่างหน่วยงานในการขุดค้น ศึกษา และอนุรักษ์ รวมถึงบทบาทของชุมชนท้องถิ่นในการดูแลมรดกทางธรณีวิทยา",
+      ],
+      quote: "“ชาวบ้านตั้งชื่อเฉพาะให้กระดูกเหล่านี้” — [รอยืนยันเรื่องเล่า]",
+    },
+    milestones: {
+      index: "02 / TIMELINE",
+      title: "เหตุการณ์สำคัญ",
+      items: [
+        {
+          year: "25XX",
+          title: "ค้นพบซากกระดูก",
+          description: "พบชิ้นส่วนกระดูกในเขตวนอุทยานแก่งหลวง",
+        },
+        {
+          year: "25XX",
+          title: "สำรวจและขุดค้น",
+          description: "ขุดค้นอย่างเป็นระบบร่วมกับกรมทรัพยากรธรณีฯ",
+        },
+        {
+          year: "25XX",
+          title: "ศึกษาวิจัย",
+          description: "ศึกษาเปรียบเทียบลักษณะทางบรรพชีวินวิทยา",
+        },
+        {
+          year: "25XX",
+          title: "จัดแสดง",
+          description: "สร้างอาคารนิทรรศการและจัดแสดงในพื้นที่",
+        },
+        {
+          year: "2569",
+          title: "เปิดตัวเว็บไซต์",
+          description: "คลังข้อมูลออนไลน์ • ให้ทุกคนเข้าถึงกระดูกแต่ละชิ้น",
+          highlight: true,
+        },
+      ],
+    },
+    mission: {
+      index: "03 / MISSION",
+      title: "สิ่งที่เราทำ",
+      items: [
+        {
+          number: "01",
+          title: "อนุรักษ์",
+          description:
+            "ดูแลรักษาซากดึกดำบรรพ์และแหล่งขุดค้นให้คงอยู่ได้อย่างสมบูรณ์ที่สุด",
+        },
+        {
+          number: "02",
+          title: "เผยแพร่ความรู้",
+          description:
+            "สื่อสารข้อมูลทางวิทยาศาสตร์ให้เข้าใจง่ายสำหรับเยาวชนและประชาชนทั่วไป",
+        },
+        {
+          number: "03",
+          title: "พัฒนาชุมชน",
+          description:
+            "ส่งเสริมการท่องเที่ยวเชิงธรณีวิทยาและเศรษฐกิจชุมชนในพื้นที่เชียงม่วน",
+        },
+      ],
+    },
+    people: {
+      index: "04 / PEOPLE",
+      title: "ผู้อยู่เบื้องหลัง",
+      members: [
+        {
+          name: "ชื่อ–นามสกุล",
+          role: "ตำแหน่ง / หน่วยงาน",
+          photoCaption: "ภาพบุคคล",
+        },
+        {
+          name: "ชื่อ–นามสกุล",
+          role: "ตำแหน่ง / หน่วยงาน",
+          photoCaption: "ภาพบุคคล",
+        },
+        {
+          name: "ชื่อ–นามสกุล",
+          role: "ตำแหน่ง / หน่วยงาน",
+          photoCaption: "ภาพบุคคล",
+        },
+        {
+          name: "ชื่อ–นามสกุล",
+          role: "ตำแหน่ง / หน่วยงาน",
+          photoCaption: "ภาพบุคคล",
+        },
+      ],
+      partnerCaption: "โลโก้หน่วยงาน",
+      partnerCount: 5,
+    },
+  },
+  newsPage: {
+    meta: {
+      title: "ข่าวสาร & กิจกรรม — CHIANG MUAN",
+      description:
+        "ข่าวประชาสัมพันธ์ กิจกรรม นิทรรศการ และความคืบหน้างานวิจัยฟอสซิลไดโนเสาร์เชียงม่วน",
+    },
+    hero: {
+      kicker: "NEWS & EVENTS",
+      titleLine1: "ข่าว &",
+      titleLine2: "กิจกรรม",
+      subtitle:
+        "ข่าวประชาสัมพันธ์ กิจกรรม และความคืบหน้างานวิจัยในสถานีเชียงม่วน",
+    },
+    searchPlaceholder: "ค้นหาข่าว...",
+    emptyState: "ไม่พบข่าวสารที่ตรงกับคำค้นหาหรือหมวดหมู่ที่เลือก",
+    categories: [
+      { key: "all", label: "ทั้งหมด" },
+      { key: "pr", label: "ประชาสัมพันธ์" },
+      { key: "event", label: "กิจกรรม" },
+      { key: "research", label: "งานวิจัย" },
+      { key: "notice", label: "ประกาศ" },
+    ],
+    featured: {
+      badge: "ข่าวเด่น",
+      date: "12.11.69",
+      title: "เปิดให้เข้าชมนิทรรศการโครงกระดูกรอบพิเศษ",
+      excerpt:
+        "คำโปรยสั้นๆ ของข่าว 2–3 บรรทัด อธิบายรายละเอียดกิจกรรม เวลาเปิดให้เข้าชม และไฮไลต์สำคัญของนิทรรศการรอบพิเศษ",
+      cta: "อ่านต่อ →",
+      imageCaption: "ภาพข่าวเด่น",
+    },
+    articles: [
+      {
+        id: "art-1",
+        index: "01",
+        title: "ค่ายนักบรรพชีวินน้อย สำหรับนักเรียนในจังหวัดพะเยา",
+        categoryKey: "event",
+        categoryLabel: "กิจกรรม",
+        date: "08.11.69",
+      },
+      {
+        id: "art-2",
+        index: "02",
+        title: "อัปเดตความคืบหน้าการศึกษากระดูกจากบ้านมาง",
+        categoryKey: "research",
+        categoryLabel: "งานวิจัย",
+        date: "29.10.69",
+        hasPreview: true,
+      },
+      {
+        id: "art-3",
+        index: "03",
+        title: "ประกาศเวลาทำการช่วงวันหยุดยาว",
+        categoryKey: "notice",
+        categoryLabel: "ประกาศ",
+        date: "18.10.69",
+      },
+      {
+        id: "art-4",
+        index: "04",
+        title: "หัวข้อข่าวตัวอย่างสำหรับวางโครง — ประชาสัมพันธ์นิทรรศการ",
+        categoryKey: "pr",
+        categoryLabel: "ประชาสัมพันธ์",
+        date: "09.10.69",
+      },
+      {
+        id: "art-5",
+        index: "05",
+        title: "หัวข้อข่าวตัวอย่างสำหรับวางโครง — เวิร์กชอปจำลองการขุดค้น",
+        categoryKey: "event",
+        categoryLabel: "กิจกรรม",
+        date: "01.10.69",
+      },
+      {
+        id: "art-6",
+        index: "06",
+        title: "หัวข้อข่าวตัวอย่างสำหรับวางโครง — เผยแพร่บทความวิชาการชุดใหม่",
+        categoryKey: "research",
+        categoryLabel: "งานวิจัย",
+        date: "22.09.69",
+      },
+    ],
+    newsletter: {
+      kicker: "NEWSLETTER",
+      title: "รับข่าวก่อนใคร",
+      subtitle: "กิจกรรมและนิทรรศการใหม่ เดือนละไม่เกิน 2 ฉบับ",
+      placeholder: "อีเมลของคุณ...",
+      cta: "สมัครรับข่าว",
+      successMessage: "ลงทะเบียนรับข่าวสารเรียบร้อยแล้ว ขอบคุณที่ติดตามครับ",
+    },
+  },
+  contactPage: {
+    meta: {
+      title: "ติดต่อเรา — CHIANG MUAN",
+      description:
+        "ติดต่อสอบถามข้อมูล นัดหมายเข้าชมเป็นหมู่คณะ แผนที่ และคำถามที่พบบ่อย พิพิธภัณฑ์ไดโนเสาร์เชียงม่วน",
+    },
+    hero: {
+      kicker: "CONTACT",
+      titleLine1: "คุยกับ",
+      titleLine2: "เรา",
+      subtitle:
+        "สอบถามข้อมูล นัดหมายเข้าชมเป็นหมู่คณะ หรือติดต่อความร่วมมือด้านวิชาการ",
+      responseTime: "ตอบกลับภายใน [X] วันทำการ",
+    },
+    form: {
+      nameLabel: "ชื่อ–นามสกุล *",
+      namePlaceholder: "ชื่อของคุณ",
+      emailLabel: "อีเมล *",
+      emailPlaceholder: "name@email.com",
+      phoneLabel: "เบอร์โทรศัพท์",
+      phonePlaceholder: "08X-XXX-XXXX",
+      topicLabel: "หัวข้อที่ติดต่อ *",
+      topics: ["เข้าชมเป็นหมู่คณะ", "ความร่วมมือวิจัย", "สื่อมวลชน", "อื่นๆ"],
+      messageLabel: "ข้อความ *",
+      messagePlaceholder: "พิมพ์ข้อความของคุณ...",
+      pdpaLabel: "ยอมรับเงื่อนไขความเป็นส่วนตัว PDPA",
+      submitCta: "ส่งข้อความ →",
+      successTitle: "ได้รับข้อความของคุณเรียบร้อยแล้ว",
+      successBody:
+        "ทีมงานสถานีเชียงม่วนจะติดต่อกลับทางอีเมลที่คุณระบุภายในเวลาทำการ",
+    },
+    infoStrip: [
+      {
+        label: "ที่อยู่",
+        value: "วนอุทยานแก่งหลวง บ้านมาง",
+        subValue: "อ.เชียงม่วน จ.พะเยา",
+      },
+      {
+        label: "โทรศัพท์",
+        value: "0XX-XXX-XXXX",
+      },
+      {
+        label: "อีเมล",
+        value: "info@xxxx.go.th",
+      },
+      {
+        label: "เวลาทำการ",
+        value: "[วัน] [เวลา] น.",
+      },
+    ],
+    map: {
+      buttonLabel: "วนอุทยานแก่งหลวง • เปิดแผนที่ →",
+      caption: "แผนที่ (Google Maps embed)",
+    },
+    faq: {
+      kicker: "FAQ",
+      title: "คำถามที่พบบ่อย",
+      items: [
+        {
+          question: "ต้องจองล่วงหน้าหรือไม่สำหรับหมู่คณะ?",
+          answer:
+            "คำตอบแบบย่อ 2–3 บรรทัด สำหรับหมู่คณะตั้งแต่ 10 คนขึ้นไป กรุณาจองล่วงหน้าอย่างน้อย 7 วัน ผ่านแบบฟอร์มด้านบนหรือทางโทรศัพท์ เพื่อจัดเตรียมวิทยากรนำชม",
+        },
+        {
+          question: "มีค่าเข้าชมหรือไม่?",
+          answer:
+            "เปิดให้เข้าชมฟรีสำหรับนักเรียน นักศึกษา และประชาชนทั่วไป หากมีการจัดกิจกรรมเวิร์กชอปพิเศษจะแจ้งรายละเอียดล่วงหน้าในหน้าข่าวสาร",
+        },
+        {
+          question: "ขอใช้ภาพบนเว็บไซต์เพื่อการศึกษาได้หรือไม่?",
+          answer:
+            "สามารถนำไปใช้ประกอบการเรียนการสอนและงานวิจัยที่ไม่แสวงหากำไรได้ โดยกรุณาอ้างอิงแหล่งที่มา หรือติดต่อทีมงานเพื่อขอไฟล์ความละเอียดสูง",
+        },
+        {
+          question: "มีบริการนำชมหรือวิทยากรหรือไม่?",
+          answer:
+            "มีบริการวิทยากรบรรยายและนำชมสำหรับคณะทัศนศึกษาและสถาบันการศึกษา สามารถระบุวันที่และจำนวนผู้เข้าชมในแบบฟอร์มติดต่อด้านบนได้เลยครับ",
+        },
+      ],
+    },
+  },
+  dinosaurPage: {
+    meta: {
+      title: "ซอโรพอดเชียงม่วน — CHIANG MUAN",
+      description:
+        "สำรวจโครงกระดูกไดโนเสาร์ซอโรพอดแห่งเชียงม่วน ทีละชิ้น ข้อมูลทางวิทยาศาสตร์ คลังภาพกระดูก และประวัติการขุดค้น",
+    },
+    hero: {
+      breadcrumbs: ["หน้าแรก", "ไดโนเสาร์", "ซอโรพอดเชียงม่วน"],
+      badges: ["SAUROPODA", "PY01", "จูแรสซิก • เชียงม่วน"],
+      titleLine1: "ซอโรพอด",
+      titleLine2: "เชียงม่วน",
+      scientificName: "Sauropoda gen. et sp. indet. (รอการตั้งชื่อ)",
+      description:
+        "ไดโนเสาร์กินพืชคอยาวขนาดใหญ่ที่ขุดพบในหมวดหินเชียงม่วน บ้านมาง อ.เชียงม่วน จ.พะเยา เป็นหลักฐานสำคัญที่เชื่อมโยงวิวัฒนาการของซอโรพอดยุคจูแรสซิกในเอเชีย",
+      stats: [
+        { value: "104", label: "ชิ้นที่พบ" },
+        { value: "[XX] ม.", label: "ความยาว" },
+        { value: "[XX] ตัน", label: "น้ำหนัก" },
+        { value: "[XXX]", label: "ล้านปีก่อน" },
+      ],
+      scaleNote: "1.7 ม. · สเกลชั่วคราว",
+      subNav: [
+        { label: "01 ภาพรวม", href: "#overview" },
+        { label: "02 โครงกระดูก", href: "#skeleton" },
+        { label: "03 ข้อมูล", href: "#science" },
+        { label: "04 คลังกระดูก", href: "#archive" },
+        { label: "05 ภาคสนาม", href: "#dig-process" },
+        { label: "06 อ้างอิง", href: "#references" },
+      ],
+    },
+    skeleton: {
+      index: "02 / SKELETON",
+      title: "สำรวจโครงกระดูก",
+      instruction:
+        "กดจุดบนตัวไดโนเสาร์ หรือเลือกหมวดด้านล่าง เพื่อดูภาพกระดูกจริงทีละชิ้น",
+      viewModes: ["โครงกระดูก", "หุ่นจริง", "เทียบทับ"],
+      toggleFoundOnly: "เฉพาะกระดูกที่พบ",
+      toggleGrid: "เส้นเทียบ",
+      togglePins: "หมุดกำกับ",
+      photoCaption: "ภาพถ่ายกระดูกจริง",
+      countLabel: "จำนวนที่พบ",
+      codeLabel: "รหัส",
+      statusLabel: "สถานะ",
+      cta3d: "ดู 3D",
+      ctaNext: "ถัดไป →",
+      filterLabel: "เลือกดู:",
+      filterAll: "ทั้งหมด",
+      bones: [
+        {
+          id: "skull",
+          number: "01",
+          shortLabel: "กะโหลก",
+          title: "ฟันและขากรรไกร",
+          scientificName: "TEETH & JAW",
+          code: "PY01-01",
+          count: "[XX] ชิ้น",
+          status: "ขุดพบจริง",
+          xPercent: 7,
+          yPercent: 12,
+        },
+        {
+          id: "neck",
+          number: "02",
+          shortLabel: "คอ",
+          title: "กระดูกสันหลังส่วนคอ",
+          scientificName: "CERVICAL VERTEBRA",
+          code: "PY01-02",
+          count: "[XX] ชิ้น",
+          status: "ขุดพบจริง",
+          xPercent: 22,
+          yPercent: 30,
+        },
+        {
+          id: "back",
+          number: "03",
+          shortLabel: "หลัง",
+          title: "กระดูกสันหลังส่วนหลัง",
+          scientificName: "DORSAL VERTEBRA",
+          code: "PY01-03",
+          count: "[XX] ชิ้น",
+          status: "ขุดพบจริง",
+          xPercent: 41,
+          yPercent: 43,
+        },
+        {
+          id: "ribs",
+          number: "04",
+          shortLabel: "ซี่โครง",
+          title: "ซี่โครง",
+          scientificName: "DORSAL RIBS",
+          code: "PY01-04",
+          count: "[XX] ชิ้น",
+          status: "ขุดพบจริง",
+          xPercent: 39,
+          yPercent: 56,
+        },
+        {
+          id: "pelvis",
+          number: "05",
+          shortLabel: "สะโพก",
+          title: "กระดูกเชิงกราน",
+          scientificName: "PELVIS",
+          code: "PY01-05",
+          count: "[XX] ชิ้น",
+          status: "ขุดพบจริง",
+          xPercent: 52,
+          yPercent: 50,
+        },
+        {
+          id: "tail",
+          number: "06",
+          shortLabel: "หาง",
+          title: "กระดูกสันหลังส่วนหาง",
+          scientificName: "CAUDAL VERTEBRA",
+          code: "PY01-06",
+          count: "[XX] ชิ้น",
+          status: "ขุดพบจริง",
+          xPercent: 72,
+          yPercent: 62,
+        },
+        {
+          id: "forelimb",
+          number: "07",
+          shortLabel: "ขาหน้า",
+          title: "กระดูกต้นแขน",
+          scientificName: "HUMERUS",
+          code: "PY01-07",
+          count: "[XX] ชิ้น",
+          status: "ขุดพบจริง",
+          xPercent: 30,
+          yPercent: 74,
+        },
+        {
+          id: "hindlimb",
+          number: "08",
+          shortLabel: "ขาหลัง",
+          title: "กระดูกต้นขา",
+          scientificName: "FEMUR",
+          code: "PY01-08",
+          count: "[XX] ชิ้น",
+          status: "ขุดพบจริง",
+          xPercent: 48,
+          yPercent: 75,
+        },
+      ],
+    },
+    science: {
+      tableHeader: "SPECIMEN DATA • PY01",
+      specs: [
+        { label: "กลุ่ม", value: "Sauropoda" },
+        { label: "รหัสแหล่งขุดค้น", value: "PY01" },
+        { label: "อายุ", value: "~[XXX] ล้านปีก่อน" },
+        { label: "ยุคธรณี", value: "จูแรสซิก" },
+        { label: "แหล่งค้นพบ", value: "บ้านมาง อ.เชียงม่วน จ.พะเยา" },
+        { label: "จำนวนที่พบ", value: "104 ชิ้น" },
+        { label: "ขนาด", value: "[XX] ม. / [XX] ตัน" },
+        { label: "การจัดแสดง", value: "พิพิธภัณฑ์เชียงม่วน" },
+      ],
+      index: "03 / SCIENCE",
+      titleLine1: "ข้อมูลทาง",
+      titleLine2: "วิทยาศาสตร์",
+      description:
+        "ซอโรพอดแห่งเชียงม่วนมีโครงสร้างกระดูกสันหลังที่มีโพรงอากาศช่วยลดน้ำหนัก และขาขนาดใหญ่ทรงเสาเพื่อรองรับน้ำหนักตัวมหาศาล สะท้อนการปรับตัวเพื่อดำรงชีวิตในป่าชุ่มชื้นยุคจูแรสซิก",
+      quote: "“ต้องกินพืชวันละ [X] กิโลกรัมเพื่อเลี้ยงร่างกายขนาดนี้”",
+      scaleTitle: "เทียบขนาดกับคน • สเกลชั่วคราว",
+    },
+    archive: {
+      index: "04 / BONE ARCHIVE",
+      title: "คลังภาพกระดูก",
+      note: "ภาพชิ้นส่วนกระดูกจริงแยกตามส่วน • กำหนดรหัส PY01 ครบทุกชิ้น",
+    },
+    digProcess: {
+      index: "05 / FIELD TO LAB",
+      title: "จากหน้าดินสู่พิพิธภัณฑ์",
+      steps: [
+        {
+          year: "25XX",
+          title: "ค้นพบ",
+          description: "ชาวบ้านและทีมสำรวจพบชิ้นส่วนกระดูกโผล่พ้นชั้นหิน",
+          photoCaption: "ภาพขั้นที่ 1",
+        },
+        {
+          year: "25XX",
+          title: "ขุดค้น",
+          description: "เปิดหน้าดินและห่อหุ้มฟอสซิลด้วยเฝือกปูนปลาสเตอร์",
+          photoCaption: "ภาพขั้นที่ 2",
+        },
+        {
+          year: "25XX",
+          title: "ศึกษาวิจัย",
+          description: "กรอแต่งหินและวิเคราะห์ลักษณะทางกายวิภาคในห้องแล็บ",
+          photoCaption: "ภาพขั้นที่ 3",
+        },
+        {
+          year: "25XX",
+          title: "จัดแสดง",
+          description: "อนุรักษ์และจัดแสดงเพื่อการเรียนรู้ที่พิพิธภัณฑ์เชียงม่วน",
+          photoCaption: "ภาพขั้นที่ 4",
+        },
+      ],
+    },
+    references: {
+      index: "06 / REFERENCES",
+      items: [
+        "[1] อ้างอิง (1) : ชื่อเรื่อง • แหล่งตีพิมพ์และปีที่เผยแพร่",
+        "[2] อ้างอิง (2) : ชื่อเรื่อง • แหล่งตีพิมพ์และปีที่เผยแพร่",
+        "[3] รายงานการขุดค้น : พิพิธภัณฑ์/กรมทรัพยากรธรณี • หน่วยงาน",
+      ],
+      downloadCta: "ดาวน์โหลดเอกสาร (PDF)",
+    },
+  },
+};

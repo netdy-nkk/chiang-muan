@@ -1,26 +1,79 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --cm-bg: #faf8f5;
+  --cm-surface: #f2ece6;
+  --cm-surface-alt: #e8dfd8;
+  --cm-border: #e4dcd5;
+  --cm-accent: #7c533e;
+  --cm-accent-hover: #654230;
+  --cm-dark: #3b2820;
+  --cm-dark-muted: #4e392f;
+  --cm-text: #3a271e;
+  --cm-text-muted: #78655c;
+  --cm-tape: #c8bbb0;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-cm-bg: var(--cm-bg);
+  --color-cm-surface: var(--cm-surface);
+  --color-cm-surface-alt: var(--cm-surface-alt);
+  --color-cm-border: var(--cm-border);
+  --color-cm-accent: var(--cm-accent);
+  --color-cm-accent-hover: var(--cm-accent-hover);
+  --color-cm-dark: var(--cm-dark);
+  --color-cm-dark-muted: var(--cm-dark-muted);
+  --color-cm-text: var(--cm-text);
+  --color-cm-text-muted: var(--cm-text-muted);
+  --color-cm-tape: var(--cm-tape);
+
+  --font-sans: var(--font-noto-thai), var(--font-geist-sans), sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--cm-bg);
+  color: var(--cm-text);
+  font-family: var(--font-sans);
+}
+
+/* Subtle architectural / field-journal grid background */
+.bg-journal-grid {
+  background-image:
+    linear-gradient(to right, rgba(124, 83, 62, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(124, 83, 62, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Soft museum-studio radial glow for Hero */
+.bg-hero-layers {
+  background-image: radial-gradient(
+    circle at 66% 52%,
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(250, 248, 245, 0.65) 45%,
+    rgba(242, 236, 230, 0.45) 100%
+  );
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
 }
